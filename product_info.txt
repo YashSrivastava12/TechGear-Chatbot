@@ -1,0 +1,429 @@
+Product: SmartWatch Pro X
+Price: ₹15,999 | Features: Heart rate, GPS, 7-day battery, water resistant 50m
+Warranty: 1 year standard, 2 years extended (₹1,999)
+Product: Wireless Earbuds Elite
+Price: ₹4,999 | Features: ANC, 24-hour battery, Bluetooth 5.2 | Warranty: 6 months
+Product: Power Bank Ultra 20000mAh
+Price: ₹2,499 | Features: Fast charging 22.5W, USB-C & USB-A | Warranty: 1 year
+Return Policy: 7-day no-questions-asked. Refund in 5-7 business days.
+Support: Mon-Sat, 9AM-6PM IST | support@techgear.com
+
+Product: TechGear Keyboard Max
+Price: ₹12,095 | Features: RGB Backlit, Mechanical, Aluminum Frame
+Warranty: 1 year standard
+
+Product: TechGear Keyboard Advanced
+Price: ₹7,879 | Features: Macro Keys, RGB Backlit, Compact 60%
+Warranty: 3 years limited
+
+Product: TechGear Speaker Ultra
+Price: ₹9,645 | Features: 360 Sound, Voice Assistant, Multi-room
+Warranty: 1 year onsite
+
+Product: TechGear Router Quantum Elite 3325
+Price: ₹9,329 | Features: Gigabit Ports, Mesh System, Wi-Fi 6
+Warranty: Lifetime support
+
+Product: TechGear Camera Prime
+Price: ₹140,316 | Features: 4K Video, Weather Sealed, Low Light Performance
+Warranty: 1 year onsite
+
+Product: TechGear Smartphone Pro
+Price: ₹22,115 | Features: 6000mAh Battery, 120Hz Screen, Waterproof, Gorilla Glass
+Warranty: Lifetime support
+
+Product: TechGear Laptop Quantum Slim 4061
+Price: ₹122,559 | Features: Ryzen 7, USB-C Hub, RTX 3060
+Warranty: 6 months
+
+Product: TechGear Smartphone Ultra
+Price: ₹61,840 | Features: 120Hz Screen, Gorilla Glass, Dual Sim, 6000mAh Battery
+Warranty: 3 years limited
+
+Product: TechGear Smartphone Elite X
+Price: ₹83,557 | Features: Gorilla Glass, Dual Sim, 6000mAh Battery
+Warranty: 1 year onsite
+
+Product: TechGear Keyboard X
+Price: ₹13,182 | Features: Compact 60%, Aluminum Frame, Quiet Keys
+Warranty: 2 years extended
+
+Product: TechGear Keyboard Plus
+Price: ₹14,333 | Features: Ergonomic, Mechanical, Compact 60%
+Warranty: 2 years extended
+
+Product: TechGear Router Lite Ultra
+Price: ₹11,092 | Features: Gigabit Ports, Mesh System, Dual Band, Parental Controls
+Warranty: 3 years limited
+
+Product: TechGear Keyboard Slim
+Price: ₹14,071 | Features: Mechanical, Quiet Keys, Wireless, Aluminum Frame
+Warranty: Lifetime support
+
+Product: TechGear Headphones Pro Quantum
+Price: ₹6,247 | Features: Noise Cancellation, Multi-point connection, 30-hour Battery
+Warranty: 1 year onsite
+
+Product: TechGear Camera Ultra
+Price: ₹197,387 | Features: Flip Screen, DSLR, Image Stabilization, Wi-Fi
+Warranty: 2 years extended
+
+Product: TechGear Monitor Elite Prime
+Price: ₹16,999 | Features: HDR10, Adjustable Stand, Eye Care, Curved
+Warranty: 1 year standard
+
+Product: TechGear Tablet Pro Quantum 4425
+Price: ₹52,249 | Features: LTE, Stylus Support, Quad Speakers
+Warranty: 2 years extended
+
+Product: TechGear Keyboard Fusion
+Price: ₹8,343 | Features: Aluminum Frame, Macro Keys, Mechanical
+Warranty: 1 year onsite
+
+Product: TechGear Tablet Plus Elite 4781
+Price: ₹75,513 | Features: Metal Body, Quad Speakers, Kids Mode, Long Battery Life
+Warranty: 2 years extended
+
+Product: TechGear Monitor Fusion
+Price: ₹27,384 | Features: USB-C Input, IPS Panel, 4K
+Warranty: 2 years extended
+
+Product: TechGear Mouse Turbo Slim 3956
+Price: ₹4,123 | Features: Bluetooth, High DPI, RGB
+Warranty: Lifetime support
+
+Product: TechGear Mouse Pro Neo 8479
+Price: ₹3,473 | Features: Silent Click, Wireless, Bluetooth, Rechargeable
+Warranty: 3 years limited
+
+Product: TechGear Mouse Turbo 7819
+Price: ₹716 | Features: Rechargeable, Side Buttons, Wireless
+Warranty: 3 years limited
+
+Product: TechGear Keyboard Sonic
+Price: ₹14,934 | Features: Ergonomic, RGB Backlit, Macro Keys
+Warranty: 6 months
+
+Product: TechGear Keyboard Elite Turbo 316
+Price: ₹12,958 | Features: Mechanical, Quiet Keys, RGB Backlit
+Warranty: 1 year standard
+
+Product: TechGear Laptop Lite 5665
+Price: ₹132,991 | Features: Touchscreen, Backlit Keyboard, Ryzen 7, 512GB SSD
+Warranty: 1 year standard
+
+Product: TechGear Keyboard Elite
+Price: ₹3,719 | Features: Quiet Keys, RGB Backlit, Ergonomic
+Warranty: 1 year standard
+
+Product: TechGear Laptop Sonic
+Price: ₹50,792 | Features: Intel i7, 4K Display, 15.6-inch
+Warranty: Lifetime support
+
+Product: TechGear Keyboard Advanced Prime
+Price: ₹1,434 | Features: Aluminum Frame, Mechanical, Ergonomic, Macro Keys
+Warranty: 1 year onsite
+
+Product: TechGear Smartphone Ultra Turbo
+Price: ₹40,622 | Features: Gorilla Glass, 120Hz Screen, 6000mAh Battery
+Warranty: 1 year onsite
+
+Product: TechGear Router Slim
+Price: ₹14,885 | Features: App Support, Wide Coverage, Dual Band
+Warranty: 6 months
+
+Product: TechGear Headphones Pro Sonic
+Price: ₹8,281 | Features: Bass Boost, Wireless, Multi-point connection, Noise Cancellation
+Warranty: 2 years extended
+
+Product: TechGear Keyboard Quantum 7249
+Price: ₹6,106 | Features: Ergonomic, Quiet Keys, Wireless, Aluminum Frame
+Warranty: 2 years extended
+
+Product: TechGear Laptop X 5627
+Price: ₹86,453 | Features: 512GB SSD, Ryzen 7, 14-inch, Backlit Keyboard
+Warranty: Lifetime support
+
+Product: TechGear Smartphone Pro Turbo 8348
+Price: ₹80,712 | Features: 6000mAh Battery, Dual Sim, OLED Display
+Warranty: 1 year standard
+
+Product: TechGear Laptop Ultra Prime 7238
+Price: ₹68,812 | Features: 1TB SSD, Intel i7, 512GB SSD
+Warranty: 3 years limited
+
+Product: TechGear Laptop Max
+Price: ₹137,082 | Features: 16GB RAM, RTX 3060, 15.6-inch, Touchscreen
+Warranty: 1 year standard
+
+Product: TechGear Headphones Sonic
+Price: ₹16,983 | Features: Foldable, 30-hour Battery, Multi-point connection, Noise Cancellation
+Warranty: Lifetime support
+
+Product: TechGear Headphones Sonic Ultra
+Price: ₹2,508 | Features: Foldable, Wireless, Bass Boost, Mic included
+Warranty: 1 year standard
+
+Product: TechGear Keyboard Elite Pro
+Price: ₹2,320 | Features: Ergonomic, Mechanical, Quiet Keys
+Warranty: Lifetime support
+
+Product: TechGear Speaker Advanced Turbo 4289
+Price: ₹22,384 | Features: Multi-room, Deep Bass, 360 Sound, Waterproof
+Warranty: 1 year onsite
+
+Product: TechGear Laptop Ultra
+Price: ₹33,544 | Features: 14-inch, Touchscreen, Ryzen 7, USB-C Hub
+Warranty: 3 years limited
+
+Product: TechGear Laptop Plus Max
+Price: ₹56,495 | Features: 16GB RAM, 14-inch, 512GB SSD
+Warranty: 3 years limited
+
+Product: TechGear Headphones Slim
+Price: ₹16,369 | Features: Multi-point connection, Noise Cancellation, Foldable, Over-ear
+Warranty: 6 months
+
+Product: TechGear Smartphone Fusion Neo 5343
+Price: ₹77,187 | Features: Gorilla Glass, Waterproof, Face Unlock
+Warranty: Lifetime support
+
+Product: TechGear Laptop Pro 4166
+Price: ₹68,171 | Features: Ryzen 7, 16GB RAM, Backlit Keyboard
+Warranty: 2 years extended
+
+Product: TechGear Keyboard Turbo Elite 7736
+Price: ₹4,945 | Features: Mechanical, Quiet Keys, Compact 60%, Aluminum Frame
+Warranty: 1 year onsite
+
+Product: TechGear Keyboard Sonic Neo
+Price: ₹7,647 | Features: Quiet Keys, Compact 60%, Wireless
+Warranty: 3 years limited
+
+Product: TechGear Camera Turbo Sonic
+Price: ₹185,807 | Features: Weather Sealed, Mirrorless, Wi-Fi
+Warranty: 1 year standard
+
+Product: TechGear Headphones Neo Lite 7397
+Price: ₹12,893 | Features: Noise Cancellation, Foldable, 30-hour Battery, Mic included
+Warranty: Lifetime support
+
+Product: TechGear Headphones Neo
+Price: ₹18,441 | Features: Mic included, Bass Boost, Noise Cancellation
+Warranty: 1 year standard
+
+Product: TechGear Tablet Sonic Neo 992
+Price: ₹36,223 | Features: Quad Speakers, 10-inch Display, LTE, Long Battery Life
+Warranty: 2 years extended
+
+Product: TechGear Speaker Advanced
+Price: ₹12,126 | Features: Multi-room, Waterproof, Bluetooth 5.0, Deep Bass
+Warranty: Lifetime support
+
+Product: TechGear Smartphone X Lite 2190
+Price: ₹39,736 | Features: Dual Sim, Waterproof, Face Unlock
+Warranty: 3 years limited
+
+Product: TechGear Headphones Quantum Ultra 3724
+Price: ₹17,249 | Features: Mic included, Foldable, Noise Cancellation, Wireless
+Warranty: 6 months
+
+Product: TechGear Speaker Sonic Lite
+Price: ₹8,872 | Features: Multi-room, Bluetooth 5.0, Voice Assistant
+Warranty: Lifetime support
+
+Product: TechGear Mouse Advanced Slim 7904
+Price: ₹6,081 | Features: Side Buttons, Rechargeable, Wireless
+Warranty: 3 years limited
+
+Product: TechGear Laptop Prime 1797
+Price: ₹126,867 | Features: USB-C Hub, Backlit Keyboard, 16GB RAM, Ryzen 7
+Warranty: 3 years limited
+
+Product: TechGear Camera Fusion Advanced
+Price: ₹91,497 | Features: 4K Video, Wi-Fi, Weather Sealed
+Warranty: Lifetime support
+
+Product: TechGear Mouse Elite Ultra
+Price: ₹1,362 | Features: RGB, Ergonomic Design, Bluetooth
+Warranty: 3 years limited
+
+Product: TechGear Laptop Lite
+Price: ₹60,540 | Features: 512GB SSD, 4K Display, 1TB SSD
+Warranty: Lifetime support
+
+Product: TechGear Tablet Turbo Quantum
+Price: ₹11,991 | Features: Quad Speakers, Stylus Support, Kids Mode, 10-inch Display
+Warranty: Lifetime support
+
+Product: TechGear Tablet Prime
+Price: ₹67,727 | Features: Metal Body, Kids Mode, 10-inch Display
+Warranty: 6 months
+
+Product: TechGear Tablet Slim Ultra
+Price: ₹45,615 | Features: Quad Speakers, Kids Mode, LTE
+Warranty: Lifetime support
+
+Product: TechGear Laptop Max Lite
+Price: ₹104,134 | Features: 16GB RAM, 512GB SSD, 1TB SSD, Ryzen 7
+Warranty: 1 year standard
+
+Product: TechGear Smartphone Fusion Fusion
+Price: ₹27,525 | Features: Dual Sim, Face Unlock, 50MP Camera
+Warranty: 1 year standard
+
+Product: TechGear Speaker Ultra 6923
+Price: ₹9,621 | Features: Deep Bass, Portable, Voice Assistant, Waterproof
+Warranty: Lifetime support
+
+Product: TechGear Mouse X
+Price: ₹2,158 | Features: Ergonomic Design, Silent Click, RGB
+Warranty: 1 year standard
+
+Product: TechGear Laptop Quantum Turbo 799
+Price: ₹114,608 | Features: 512GB SSD, 16GB RAM, 4K Display, 14-inch
+Warranty: 1 year standard
+
+Product: TechGear Tablet Plus Sonic
+Price: ₹71,434 | Features: Quad Speakers, Stylus Support, LTE
+Warranty: 6 months
+
+Product: TechGear Monitor Max Slim 3640
+Price: ₹47,056 | Features: 144Hz, Curved, IPS Panel
+Warranty: 2 years extended
+
+Product: TechGear Keyboard Quantum
+Price: ₹11,780 | Features: Ergonomic, Wireless, Compact 60%, Mechanical
+Warranty: 3 years limited
+
+Product: TechGear Monitor Plus Ultra
+Price: ₹26,102 | Features: Curved, Adjustable Stand, 144Hz
+Warranty: 1 year onsite
+
+Product: TechGear Router Turbo
+Price: ₹8,948 | Features: Gigabit Ports, App Support, Wide Coverage, Parental Controls
+Warranty: 1 year onsite
+
+Product: TechGear Tablet Turbo 753
+Price: ₹21,016 | Features: Kids Mode, Quad Speakers, Metal Body, Long Battery Life
+Warranty: Lifetime support
+
+Product: TechGear Tablet X Ultra
+Price: ₹29,382 | Features: Long Battery Life, Stylus Support, 10-inch Display
+Warranty: 1 year onsite
+
+Product: TechGear Headphones X Lite
+Price: ₹5,627 | Features: Bass Boost, Wireless, Mic included
+Warranty: 1 year onsite
+
+Product: TechGear Monitor Slim Prime
+Price: ₹37,962 | Features: 4K, HDR10, Curved
+Warranty: 6 months
+
+Product: TechGear Router X Fusion 6915
+Price: ₹15,646 | Features: Dual Band, Mesh System, Parental Controls
+Warranty: 2 years extended
+
+Product: TechGear Camera Prime Ultra
+Price: ₹142,536 | Features: DSLR, Wi-Fi, Low Light Performance
+Warranty: 1 year onsite
+
+Product: TechGear Headphones Fusion
+Price: ₹4,342 | Features: Wireless, Foldable, Mic included, Over-ear
+Warranty: 3 years limited
+
+Product: TechGear Camera Turbo Advanced
+Price: ₹70,810 | Features: DSLR, Flip Screen, Image Stabilization
+Warranty: 3 years limited
+
+Product: TechGear Tablet Fusion Quantum
+Price: ₹27,806 | Features: Quad Speakers, LTE, Kids Mode, Metal Body
+Warranty: Lifetime support
+
+Product: TechGear Keyboard Prime 3630
+Price: ₹14,865 | Features: Macro Keys, RGB Backlit, Ergonomic, Mechanical
+Warranty: 1 year onsite
+
+Product: TechGear Headphones Plus 887
+Price: ₹1,039 | Features: Mic included, 30-hour Battery, Multi-point connection
+Warranty: 2 years extended
+
+Product: TechGear Headphones Advanced Advanced
+Price: ₹14,197 | Features: Multi-point connection, Over-ear, Mic included, Foldable
+Warranty: 2 years extended
+
+Product: TechGear Headphones Neo Fusion
+Price: ₹3,479 | Features: Mic included, 30-hour Battery, Bass Boost
+Warranty: Lifetime support
+
+Product: TechGear Monitor Fusion 6066
+Price: ₹33,637 | Features: Built-in Speakers, Adjustable Stand, Eye Care, IPS Panel
+Warranty: Lifetime support
+
+Product: TechGear Router Turbo X
+Price: ₹2,490 | Features: Dual Band, Mesh System, Gigabit Ports
+Warranty: 1 year onsite
+
+Product: TechGear Headphones Slim 6693
+Price: ₹3,681 | Features: Multi-point connection, Foldable, Over-ear
+Warranty: 1 year standard
+
+Product: TechGear Keyboard Ultra Turbo 5320
+Price: ₹7,222 | Features: Compact 60%, Wireless, Quiet Keys
+Warranty: 1 year standard
+
+Product: TechGear Mouse Max
+Price: ₹1,482 | Features: Rechargeable, Side Buttons, Silent Click, RGB
+Warranty: 1 year onsite
+
+Product: TechGear Laptop Slim Neo 8399
+Price: ₹80,162 | Features: 16GB RAM, 512GB SSD, RTX 3060, 14-inch
+Warranty: Lifetime support
+
+Product: TechGear Camera Neo Pro 7093
+Price: ₹108,361 | Features: Wi-Fi, Image Stabilization, DSLR, Weather Sealed
+Warranty: 1 year standard
+
+Product: TechGear Speaker Ultra Slim 3134
+Price: ₹8,537 | Features: Deep Bass, Bluetooth 5.0, Waterproof
+Warranty: 1 year standard
+
+Product: TechGear Smartphone Sonic 6007
+Price: ₹49,111 | Features: Waterproof, Face Unlock, Gorilla Glass, 6000mAh Battery
+Warranty: 2 years extended
+
+Product: TechGear Tablet Advanced Pro
+Price: ₹67,618 | Features: Long Battery Life, Kids Mode, 10-inch Display
+Warranty: 1 year onsite
+
+Product: TechGear Laptop Elite
+Price: ₹125,596 | Features: 4K Display, 1TB SSD, 14-inch
+Warranty: 1 year standard
+
+Product: TechGear Router Slim 4909
+Price: ₹12,685 | Features: Dual Band, Wi-Fi 6, Parental Controls, Mesh System
+Warranty: 6 months
+
+Product: TechGear Mouse Plus
+Price: ₹6,049 | Features: Silent Click, Ergonomic Design, Side Buttons
+Warranty: 3 years limited
+
+Product: TechGear Monitor Prime
+Price: ₹47,078 | Features: HDR10, IPS Panel, 144Hz, Adjustable Stand
+Warranty: 3 years limited
+
+Product: TechGear Headphones Ultra Plus 8799
+Price: ₹15,650 | Features: Wireless, Noise Cancellation, Bass Boost
+Warranty: Lifetime support
+
+Product: TechGear Mouse Prime Elite 2793
+Price: ₹7,219 | Features: High DPI, RGB, Wireless
+Warranty: 3 years limited
+
+Product: TechGear Smartphone Pro Prime
+Price: ₹21,249 | Features: 120Hz Screen, 5G, 50MP Camera
+Warranty: 1 year standard
+
+Product: TechGear Speaker Lite Max 7146
+Price: ₹5,926 | Features: Deep Bass, Bluetooth 5.0, Multi-room, Portable
+Warranty: 2 years extended

@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-google-genai
+chromadb
+fastapi
+uvicorn
+langgraph
+python-dotenv
